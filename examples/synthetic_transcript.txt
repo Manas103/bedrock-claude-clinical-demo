@@ -1,0 +1,32 @@
+[synthetic transcript - no real patient data]
+Call between a pharmacist (RPh) and a member (M). Member identifiers below
+are fictional and were generated for documentation purposes only.
+
+RPh: Hi, this is Jamie from the medication-management team. Am I speaking
+     with the member on file?
+M:   Yes, that's me.
+RPh: Great. I'm calling to follow up on your blood-pressure medication. How
+     have you been feeling on the lisinopril?
+M:   Honestly, not great. I get this dry cough, especially at night. It
+     keeps me up.
+RPh: How long has the cough been going on?
+M:   About three weeks. Started a few days after the last refill.
+RPh: Are you taking it every day at the same time?
+M:   I try, but I missed maybe four doses last week. I travel for work.
+RPh: Got it. Do you remember the dose? It should be on the bottle.
+M:   Lisinopril ten milligrams, once a day.
+RPh: And your last blood-pressure reading?
+M:   The cuff at home said one-forty-two over eighty-eight yesterday morning.
+RPh: Any chest pain, swelling in the ankles, or shortness of breath?
+M:   No, none of that.
+RPh: Okay. The cough is a known side effect of lisinopril. I'd like to talk
+     to your prescriber about switching you to an ARB - losartan is the
+     usual swap. I'll send a note today. In the meantime, keep taking the
+     lisinopril as prescribed; don't stop on your own.
+M:   Understood.
+RPh: I'll also leave a reminder in the app for your morning dose since
+     travel is throwing off the schedule. Anything else on your mind?
+M:   That's it. Thanks.
+RPh: Thank you. We'll follow up within forty-eight hours after I hear back
+     from the prescriber.
+[end of transcript]
